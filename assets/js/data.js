@@ -395,6 +395,7 @@ window.PORTFOLIO_DATA = {
     email: "nura.mehdinafaa@ikmail.com",
     phone: "06 04 02 17 39",
     phoneIntl: "+33604021739",
+    linkedin: "https://www.linkedin.com/in/nura-mehdi-nafaa-78ba903a7",
     cv: "assets/docs/CV_Nura_Mehdi_Nafaa.pdf"
   },
 
@@ -410,7 +411,8 @@ window.PORTFOLIO_DATA = {
       { version: "v1.1", date: "Décembre 2026", items: [
         "Contenu aligné sur le nouveau CV (compétences, centres d'intérêt, expériences)",
         "Ajout : routage dynamique, certification CCNA (en cours), TryHackMe",
-        "Photo de profil, période de stage : 19 avril → 25 juin 2027"
+        "Photo de profil, période de stage : 19 avril → 25 juin 2027",
+        "CV avec QR code vers le portfolio, lien LinkedIn"
       ] },
       { version: "v1.0", date: "Novembre 2026", items: [
         "Lancement initial du portfolio",
@@ -448,7 +450,7 @@ window.I18N = {
     "cv.title": "Curriculum Vitae", "cv.sub": "L'essentiel de mon CV en un coup d'œil.",
     "cv.download": "Télécharger le CV (PDF)", "cv.view": "Ouvrir dans un onglet",
     "contact.title": "Contact", "contact.sub": "Un stage à proposer ? Le terminal est ouvert.",
-    "contact.mail": "Envoyer un email", "contact.copy": "Copier l'email", "contact.call": "Appeler : 06 04 02 17 39",
+    "contact.mail": "Envoyer un email", "contact.copy": "Copier l'email", "contact.linkedin": "Mon LinkedIn", "contact.call": "Appeler : 06 04 02 17 39",
     "toast.copied": "Adresse email copiée !",
     "btn.readmore": "Lire plus", "btn.close": "Fermer",
     "footer.credits": "Crédits & Stack technique", "footer.legal": "Mentions légales & Confidentialité"
@@ -475,7 +477,7 @@ window.I18N = {
     "cv.title": "Currículum", "cv.sub": "Lo esencial de mi CV de un vistazo.",
     "cv.download": "Descargar el CV (PDF)", "cv.view": "Abrir en una pestaña",
     "contact.title": "Contacto", "contact.sub": "¿Unas prácticas que proponer? El terminal está abierto.",
-    "contact.mail": "Enviar un email", "contact.copy": "Copiar el email", "contact.call": "Llamar: 06 04 02 17 39",
+    "contact.mail": "Enviar un email", "contact.copy": "Copiar el email", "contact.linkedin": "Mi LinkedIn", "contact.call": "Llamar: 06 04 02 17 39",
     "toast.copied": "¡Email copiado!",
     "btn.readmore": "Leer más", "btn.close": "Cerrar",
     "footer.credits": "Créditos y stack técnico", "footer.legal": "Aviso legal y privacidad"
@@ -502,7 +504,7 @@ window.I18N = {
     "cv.title": "Resume", "cv.sub": "My resume at a glance.",
     "cv.download": "Download resume (PDF)", "cv.view": "Open in a new tab",
     "contact.title": "Contact", "contact.sub": "Got an internship? The terminal is open.",
-    "contact.mail": "Send an email", "contact.copy": "Copy email", "contact.call": "Call: +33 6 04 02 17 39",
+    "contact.mail": "Send an email", "contact.copy": "Copy email", "contact.linkedin": "My LinkedIn", "contact.call": "Call: +33 6 04 02 17 39",
     "toast.copied": "Email address copied!",
     "btn.readmore": "Read more", "btn.close": "Close",
     "footer.credits": "Credits & Tech stack", "footer.legal": "Legal notice & Privacy"

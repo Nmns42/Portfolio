@@ -1,0 +1,4 @@
+*.backup.*
+*.avant-*
+Thumbs.db
+desktop.ini

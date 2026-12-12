@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nura MEHDI NAFAA</title>
+  <meta name="description" content="Portfolio de Nura MEHDI NAFAA, étudiante en 2e année de BUT Réseaux & Télécommunications à Blagnac en recherche de stage du 19 avril au 25 juin 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=1.9">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23080b12'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='%2338bdf8' font-family='monospace'>N</text></svg>">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo mono">NMN <span class="accent">//</span> nura.mehdi</a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#about" data-i18n="nav.about">À propos</a>
+        <a href="#skills" data-i18n="nav.skills">Compétences</a>
+        <a href="#formations" data-i18n="nav.formations">Formations</a>
+        <a href="#experiences" data-i18n="nav.experiences">Expériences</a>
+        <a href="#projects" data-i18n="nav.projects">Projets</a>
+        <a href="#divers" data-i18n="nav.divers">Divers & Cyber</a>
+        <a href="#cv" data-i18n="nav.cv">CV</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch mono" role="group" aria-label="Langue">
+          <button type="button" data-lang="fr" class="active">FR</button>
+          <button type="button" data-lang="es">ES</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <a class="btn btn-primary btn-sm nav-cta" href="assets/docs/CV_Nura_Mehdi_Nafaa.pdf" download>
+          <i data-lucide="download"></i><span data-i18n="btn.cv">Télécharger mon CV</span>
+        </a>
+        <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text" data-aos="fade-up">
+          <span class="status-badge mono">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.status">Disponible · Recherche de stage de 10 semaines (du 19 avril 2027 au 25 juin 2027)</span>
+          </span>
+          <h1 class="hero-title">Nura<br><span class="gradient-text">MEHDI NAFAA</span></h1>
+          <p class="hero-subtitle mono" data-i18n="hero.subtitle">Étudiante en Réseaux & Télécoms · Administration Systèmes · Cybersécurité · Télécommunications</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/docs/CV_Nura_Mehdi_Nafaa.pdf" download><i data-lucide="download"></i><span data-i18n="btn.cv">Télécharger mon CV</span></a>
+            <a class="btn btn-ghost" href="#contact"><i data-lucide="send"></i><span data-i18n="hero.contact">Me contacter</span></a>
+          </div>
+          <div class="kpis">
+            <span class="kpi mono" data-i18n="kpi.1">🎓 2e année BUT R&T · Blagnac (31)</span>
+            <span class="kpi mono" data-i18n="kpi.2">🛡️ CTF · Root-Me · TryHackMe · Osintopia</span>
+            <span class="kpi mono" data-i18n="kpi.3">🌍 Bilingue FR/ES · Arabe (Hassaniya) courant · Anglais B1</span>
+          </div>
+        </div>
+        <div class="hero-photo" data-aos="zoom-in" data-aos-delay="150">
+          <div class="photo-frame">
+            <img id="profileImg" src="assets/img/nura.jpg" alt="Photo de Nura Mehdi Nafaa">
+            <div class="photo-fallback mono">NMN_S</div>
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          </div>
+          <div class="photo-tag mono"><i data-lucide="map-pin"></i> Blagnac · Muret · Toulouse</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-label="Outils et compétences">
+      <div class="marquee-track mono" id="marqueeTrack"></div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-card glass" data-aos="fade-up">
+          <div class="section-head left">
+            <span class="section-index mono">01 //</span>
+            <h2 data-i18n="about.title">À propos de moi</h2>
+          </div>
+          <p class="about-text" data-i18n="about.text">J'ai 19 ans, de nationalité espagnole et bilingue franco-espagnole. Actuellement étudiante en 2e année de BUT Réseaux et Télécommunications à l'IUT de Blagnac (31) depuis 2025, je me forme aux concepts fondamentaux et avancés de l'administration réseau, de la sécurité des systèmes d'information, de la virtualisation et des télécommunications. En parallèle de mes études, je pratique les CTF (Root-Me, TryHackMe, Osintopia) depuis 2025, je prépare la certification CCNA, je conçois des agents d'automatisation IA tels que des bots Telegram et je développe une application de métacognition appelée CognicQuest depuis 2026. Réactive, rigoureuse et dotée d'un esprit d'équipe, je recherche un stage technique de 10 semaines du 19 avril 2027 au 25 juin 2027 pour mettre mes compétences au service de vos infrastructures.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-index mono">02 //</span>
+          <h2 data-i18n="skills.title">Compétences</h2>
+          <p data-i18n="skills.sub">Les compétences du référentiel BUT R&T, consolidées par la pratique.</p>
+          <span class="update-badge mono"><i data-lucide="refresh-cw"></i><span data-i18n="update.badge">Compétences BUT R&T mises à jour · Décembre 2026 · Semestre 3</span></span>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+        <div class="extras-grid">
+          <div class="glass extra-card" data-aos="fade-up">
+            <h3><i data-lucide="sparkles"></i><span data-i18n="soft.title">Qualités personnelles</span></h3>
+            <div class="chips" id="softSkills"></div>
+          </div>
+          <div class="glass extra-card" data-aos="fade-up" data-aos-delay="100">
+            <h3><i data-lucide="languages"></i><span data-i18n="lang.title">Compétences linguistiques</span></h3>
+            <div id="languages"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORMATIONS ================= -->
+    <section class="section" id="formations">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-index mono">03 //</span>
+          <h2 data-i18n="formations.title">Formations</h2>
+          <p data-i18n="formations.sub">Mon parcours académique — cliquez sur « Lire plus » pour le détail.</p>
+        </div>
+        <div class="cards-2" id="formationsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCES ================= -->
+    <section class="section" id="experiences">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-index mono">04 //</span>
+          <h2 data-i18n="experiences.title">Expériences professionnelles</h2>
+          <p data-i18n="experiences.sub">Situation initiale → But → Tâches → Valeur ajoutée.</p>
+        </div>
+        <div class="cards-2" id="experiencesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-index mono">05 //</span>
+          <h2 data-i18n="projects.title">Projets</h2>
+          <p data-i18n="projects.sub">Lab personnel et SAÉ du BUT R&T — cliquez sur une carte pour l'explorer.</p>
+        </div>
+        <div class="filters mono" id="projectFilters" data-aos="fade-up"></div>
+        <div class="project-group" data-group="perso">
+          <h3 class="subsection-title mono"><span class="accent">&gt;</span> <span data-i18n="projects.perso">Projets Personnels & Innovation</span></h3>
+          <div class="cards-3" id="projectsPerso"></div>
+        </div>
+        <div class="project-group" data-group="acad">
+          <h3 class="subsection-title mono"><span class="accent">&gt;</span> <span data-i18n="projects.acad">Projets Académiques & Compétences BUT R&T (IUT de Blagnac)</span></h3>
+          <div class="cards-3" id="projectsAcad"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIVERS ================= -->
+    <section class="section" id="divers">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-index mono">06 //</span>
+          <h2 data-i18n="divers.title">Divers & Cyber</h2>
+          <p data-i18n="divers.sub">Curiosité intellectuelle, veille et discipline.</p>
+        </div>
+        <div class="cards-4" id="diversGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= CV ================= -->
+    <section class="section" id="cv">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-index mono">07 //</span>
+          <h2 data-i18n="cv.title">Curriculum Vitae</h2>
+          <p data-i18n="cv.sub">L'essentiel de mon CV en un coup d'œil.</p>
+        </div>
+        <div class="cv-card glass" data-aos="fade-up">
+          <div class="cv-preview">
+            <div class="cv-head">
+              <div class="cv-avatar mono">NMN</div>
+              <div>
+                <h3>Nura MEHDI NAFAA</h3>
+                <p class="mono muted">19 ans · Nationalité espagnole · Blagnac / Muret (31) · Permis en cours</p>
+              </div>
+            </div>
+            <div class="cv-cols">
+              <div>
+                <h4 class="mono">// Recherche</h4>
+                <p>Stage de <strong>10 semaines</strong><br>du <strong>19 avril 2027</strong> au <strong>25 juin 2027</strong></p>
+                <h4 class="mono">// Formation</h4>
+                <ul>
+                  <li>BUT R&T — IUT de Blagnac <span class="mono muted">(depuis 2025)</span></li>
+                  <li>Bac Général, spécialités Mathématiques et NSI (Numérique et Sciences Informatiques) — Lycée Pierre d'Aragon, Muret <span class="mono muted">(2025)</span></li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="mono">// Expériences</h4>
+                <ul>
+                  <li>Préparatrice de commandes — RentréeDiscount <span class="mono muted">(2026)</span></li>
+                  <li>Job étudiant : nettoyage de la ville — Atelier Jeune, Muret <span class="mono muted">(2025)</span></li>
+                </ul>
+                <h4 class="mono">// Certification</h4>
+                <p>CCNA <span class="mono muted">(en cours)</span></p>
+                <h4 class="mono">// Langues</h4>
+                <p>Français / Espagnol (bilingue) · Arabe (Hassaniya) courant · Anglais B1</p>
+              </div>
+            </div>
+          </div>
+          <div class="cv-actions">
+            <i data-lucide="file-text" class="cv-icon"></i>
+            <p class="mono muted">CV_Nura_Mehdi_Nafaa.pdf</p>
+            <a class="btn btn-primary" href="assets/docs/CV_Nura_Mehdi_Nafaa.pdf" download><i data-lucide="download"></i><span data-i18n="cv.download">Télécharger le CV (PDF)</span></a>
+            <a class="btn btn-ghost" href="assets/docs/CV_Nura_Mehdi_Nafaa.pdf" target="_blank" rel="noopener"><i data-lucide="external-link"></i><span data-i18n="cv.view">Ouvrir dans un onglet</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-index mono">08 //</span>
+          <h2 data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.sub">Un stage à proposer ? Le terminal est ouvert.</p>
+        </div>
+        <div class="terminal" data-aos="fade-up">
+          <div class="terminal-bar">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="terminal-title mono">nura@portfolio — zsh</span>
+          </div>
+          <pre class="terminal-body mono" id="terminalBody"><span class="t-prompt">~$</span> <span class="t-cmd">whoami</span>
+<span class="t-out">Nura Mehdi Nafaa — Étudiante en 2e année de BUT Réseaux &amp; Télécommunications (Blagnac)</span>
+
+<span class="t-prompt">~$</span> <span class="t-cmd">cat recherche_stage.json</span>
+<span class="t-brace">{</span>
+  <span class="t-key">"objectif"</span>: <span class="t-str">"Stage en Réseaux, Télécoms, Systèmes, Cybersécurité ou Automatisation"</span>,
+  <span class="t-key">"duree"</span>: <span class="t-str">"10 semaines"</span>,
+  <span class="t-key">"periode"</span>: <span class="t-str">"Du 19 avril 2027 au 25 juin 2027"</span>,
+  <span class="t-key">"localisation"</span>: <span class="t-str">"Blagnac, Muret, Toulouse (31) et alentours"</span>,
+  <span class="t-key">"mobilite"</span>: <span class="t-str">"Permis en cours"</span>
+<span class="t-brace">}</span>
+
+<span class="t-prompt">~$</span> <span class="t-cmd">cat contact.json</span>
+<span class="t-brace">{</span>
+  <span class="t-key">"email"</span>: <span class="t-str">"nura.mehdinafaa@ikmail.com"</span>,
+  <span class="t-key">"telephone"</span>: <span class="t-str">"06 04 02 17 39"</span>,
+  <span class="t-key">"age"</span>: <span class="t-str">"19 ans"</span>,
+  <span class="t-key">"nationalite"</span>: <span class="t-str">"Espagnole (Bilingue Franco-Espagnole)"</span>
+<span class="t-brace">}</span>
+
+<span class="t-prompt">~$</span> <span class="cursor">▌</span></pre>
+        </div>
+        <div class="contact-actions" data-aos="fade-up">
+          <button class="btn btn-ghost" id="copyEmail" type="button"><i data-lucide="copy"></i><span data-i18n="contact.copy">Copier l'email</span></button>
+          <a class="btn btn-emerald" href="tel:+33604021739"><i data-lucide="phone"></i><span data-i18n="contact.call">Appeler : 06 04 02 17 39</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <span>📍 Blagnac / Muret / Toulouse, Occitanie, France</span>
+      <span>Copyright © Nura Mehdi Nafaa — Version 1.1</span>
+      <button class="link-btn" id="openLegal" type="button"><i data-lucide="scale"></i><span data-i18n="footer.legal">Mentions légales & Confidentialité</span></button>
+      <button class="link-btn" id="openCredits" type="button"><i data-lucide="info"></i><span data-i18n="footer.credits">Crédits & Stack technique</span></button>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL ================= -->
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-x" id="modalX" aria-label="Fermer"><i data-lucide="x"></i></button>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost btn-sm" id="modalClose" type="button" data-i18n="btn.close">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"><i data-lucide="check-circle-2"></i><span id="toastText">Adresse email copiée !</span></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@0.441.0/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/data.js?v=1.9"></script>
+  <script src="assets/js/main.js?v=1.9"></script>
+</body>
+</html>

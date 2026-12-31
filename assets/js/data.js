@@ -223,6 +223,34 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
+      id: "menage",
+      icon: "sparkles",
+      title: "Job étudiant — Ménage",
+      company: "Deux entreprises",
+      location: "Muret (31)",
+      year: "2026",
+      status: "Job étudiant",
+      summary: "Entretien des locaux de deux entreprises à Muret.",
+      sections: [
+        {
+          title: "Situation initiale",
+          text: "En 2026, j'ai occupé un job étudiant à Muret, au service de deux entreprises."
+        },
+        {
+          title: "But",
+          text: "Garder propres les locaux de chacune des deux entreprises."
+        },
+        {
+          title: "Tâches",
+          text: "Entretien des locaux des deux entreprises."
+        },
+        {
+          title: "Valeur ajoutée (technique & humaine)",
+          text: "Ce job a renforcé mon autonomie et ma rigueur : un travail régulier et soigné, sur lequel deux entreprises doivent pouvoir compter."
+        }
+      ]
+    },
+    {
       id: "atelier-jeune",
       icon: "trees",
       title: "Job étudiant — Nettoyage de la ville",
@@ -408,6 +436,10 @@ window.PORTFOLIO_DATA = {
       { name: "HTML5 / CSS3 / JavaScript", role: "Code natif, sans framework", license: "—" }
     ],
     changelog: [
+      { version: "v1.2", date: "Décembre 2026", items: [
+        "Nouveau CV (PDF)",
+        "Ajout : job étudiant de ménage à Muret (2026)"
+      ] },
       { version: "v1.1", date: "Décembre 2026", items: [
         "Contenu aligné sur le nouveau CV (compétences, centres d'intérêt, expériences)",
         "Ajout : routage dynamique, certification CCNA (en cours), TryHackMe",
